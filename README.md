@@ -1,49 +1,46 @@
-<h1 align="center">Welcome to My GitHub Profile</h1>
+# Javier Gómez González
 
-<p align="center">
-  <strong>Game Designer & Developer | Passionate about innovative mechanics and engaging gameplay</strong>
-</p>
+**Level design · Gameplay programming**
 
-<h2>About Me</h2>
-<ul>
-  <li><strong>Education:</strong> Studied Video Game Design and Development at <a href="https://www.citm.upc.edu/">CITM - UPC</a></li>
-  <li><strong>Skills:</strong> Game design, programming (C#, C++), mechanics development, problem-solving</li>
-  <li><strong>Experience:</strong> Worked on various game projects and participated in multiple game jams</li>
-  <li><strong>Passion:</strong> Creating unique and immersive gaming experiences</li>
-</ul>
+Video game student at CITM – UPC. I design levels and program the gameplay that moves through them.
 
-<h2>Projects & Game Jams</h2>
-<p>Throughout my journey, I have worked on several projects, experimenting with various mechanics and gameplay elements. I have also participated in notable game jams, such as:</p>
-<ul>
-  <li><strong><a href="https://github.com/javiergg14/Stage">Gran CITM GameJam 7</a></strong>  
-    <br><em>Role:</em> Programmer - Focused on coding game systems, including level transitions, scoring systems, and game mechanics.
-  </li>
-  
-  <li><strong><a href="https://github.com/javiergg14/Macca-TowersOfGlory">Gran CITM GameJam 8</a></strong>  
-    <br><em>Role:</em> Programmer - Worked on developing key game systems, including transitions between levels, scoring mechanics, and essential gameplay elements.
-  </li>
+[Portfolio](https://javiergg14.github.io) · [LinkedIn](https://www.linkedin.com/in/javier-g%C3%B3mez-gonz%C3%A1lez-98b409303) · [Email](mailto:javigg011205@gmail.com)
 
-  <li><strong><a href="https://github.com/javiergg14/MotIVers">Premis Ludi</a></strong>  
-    <br><em>Role:</em> Programmer - Responsible for implementing game systems such as level transitions, scoring mechanics, and core gameplay features.
-  </li>
-</ul>
+---
 
+## Selected projects
 
+### Son of Ithaca (2026)
+A 3D action-adventure inspired by *The Odyssey*, made by a team of about 30. You play as Telemachus and use the masks of the gods to fight and solve puzzles.
 
-<h2>Technologies & Tools</h2>
-<p>I primarily work with:</p>
-<ul>
-  <li><strong>Game Engines:</strong> Unity (C#)</li>
-  <li><strong>Programming Languages:</strong> C++, C#</li>
-  <li><strong>Version Control:</strong> GitHub</li>
-  <li><strong>Other Tools:</strong> Photoshop, Maya, Zbrush</li>
-</ul>
+- Designed Level 1: its puzzles and the distribution of its zones.
+- Placed the cameras in Level 1 to give it a more cinematic tone.
+- Programmed the enemy base that the game's enemies are built on.
 
-<h2>Contact</h2>
-<p>If you're interested in collaborating or learning more about my work, feel free to reach out:</p>
-<ul>
-  <li><strong>Email: </strong>javigg011205@gmail.com</li>
-  <li><strong>Telefono:</strong> + 34 682 47 46 31</li>
-  <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/javier-g%C3%B3mez-gonz%C3%A1lez-98b409303">Javier Gómez González</a></li>
-  <li><strong>Portfolio:</strong> <a href="https://javiergg14.github.io/">javiergg14.github.io</a></li>
-</ul>
+[Play on itch.io](https://nobody-games-studio.itch.io/son-of-ithaca) · [Engine source](https://github.com/NobodyGamesStudio/WaveEngine)
+
+### The Apprentice (2025)
+A 2D Metroidvania made by a team of about 16, in which you control a slime that transforms into animals.
+
+- Programmed the main character from start to finish in C++ with SDL and Box2D.
+- Movement kit: jump, double jump, glide, dash, wall slide, wall jump and pushing objects.
+- Built the player's animation state system, with priorities between states.
+
+[Play on itch.io](https://oalonsoo.itch.io/the-apprentice) · [Source code](https://github.com/oscaralonsoo/TheApprentice)
+
+---
+
+## Skills
+
+| | |
+|---|---|
+| **Languages** | C, C++, C#, Unreal Engine Blueprints |
+| **Engines & tools** | Unity, Unreal Engine, Git & GitHub, SDL, Box2D |
+| **Game development** | Level design and puzzles, camera placement, gameplay programming, networking basics (TCP / UDP) |
+| **Working with people** | Team organization, group leadership, training and coaching |
+
+---
+
+## Get in touch
+
+I'm open to opportunities at game studios. The quickest way to reach me is by [email](mailto:javigg011205@gmail.com), or you can find me on [LinkedIn](https://www.linkedin.com/in/javier-g%C3%B3mez-gonz%C3%A1lez-98b409303).
